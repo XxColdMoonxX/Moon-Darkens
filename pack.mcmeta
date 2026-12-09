@@ -34,6 +34,12 @@
 				"formats": [89, 999],
 				"min_format": 89,
 				"max_format": 999
+			},
+			{
+				"directory": "26.4",
+				"formats": [104, 999],
+				"min_format": 104,
+				"max_format": 999
 			}
 		]
 	}
